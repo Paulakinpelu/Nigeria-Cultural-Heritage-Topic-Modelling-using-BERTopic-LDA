@@ -1,42 +1,70 @@
-# Nigeria-Cultural-Heritage-Topic-Modelling-using-LDA
-***© Paul Akinpelu (NLP Task 2 Assessment)***
+# Nigeria Cultural Heritage Topic Modelling using BERTopic and LDA
 
-**Overview**
-This project aims to explore the cultural heritage of Nigeria through topic modelling techniques using BERTopic and Latent Dirichlet Allocation (LDA). The dataset used contains textual information about various aspects of Nigeria's cultural heritage.
+Author: **Paul Akinpelu** (Burton, United Kingdom)
 
-**Table of Contents**
-1.	Introduction
-2.	Dataset
-3.	Usage
-4.	Results
-5.	Evaluation
-6.	Dependencies
-7.	License
-   
-**Introduction**
-Nigeria is rich in cultural heritage, with diverse ethnic groups and traditions spread across the country. Understanding and preserving this cultural heritage is crucial for maintaining Nigeria's identity and promoting cultural exchange. This project utilizes topic modelling techniques to uncover latent topics within the textual data related to Nigeria's cultural heritage.
+- Homepage: https://paulakinpelu.github.io/
+- Google Scholar: https://scholar.google.com/citations?user=SHcDA0QAAAAJ&hl=en
+- ORCID: https://orcid.org/0009-0007-4489-5642
+- ResearchGate: https://www.researchgate.net/profile/Paul-Akinpelu
+- Academia.edu: https://salford.academia.edu/PaulAkinpelu
 
-**Dataset**
-The dataset consists of text documents containing information about various aspects of Nigeria's cultural heritage. It includes descriptions of traditions, folklore, historical events, rituals, and more. Each document represents a unique aspect of Nigeria's cultural heritage.
+## Overview
 
-**Usage**
-**1.	Data Preprocessing:** Preprocess the text data by removing noise, special characters, and stopwords. Tokenization and lemmatization may also be applied to enhance data quality.
+This project explores the cultural heritage of Nigeria through topic modelling using BERTopic and Latent Dirichlet Allocation (LDA). The dataset contains textual information about various aspects of Nigeria's cultural heritage.
 
-**2.	Topic Modelling with LDA:** Employ Latent Dirichlet Allocation (LDA), a generative probabilistic model, to discover topics within the dataset.
+## Related works — please cite the DOI versions
 
-**3.	Evaluation:** Evaluate the performance of both BERTopic and LDA models using appropriate metrics such as silhouette score (BERTopic) and coherence score (LDA).
+| Work | DOI |
+|---|---|
+| Preprint: Nigeria's cultural heritage using topic modelling | [10.5281/zenodo.24963699](https://doi.org/10.5281/zenodo.24963699) |
+| Dataset: Nigeria Cultural Heritage Datasets | [10.5281/zenodo.24664669](https://doi.org/10.5281/zenodo.24664669) |
 
-**4.	Interpretation:** Interpret the discovered topics and gain insights into Nigeria's cultural heritage based on the model results.
+## Repository structure
 
-***Results***
-The results of the topic modelling process reveal a set of latent topics present in the dataset. Each topic represents a thematic cluster of documents related to specific aspects of Nigeria's cultural heritage. Visualization techniques such as word clouds or topic distribution plots may be employed to enhance result interpretation.
+| Path | Description |
+|---|---|
+| `Nigeria_Cultural_Heritage_Topic_Modelling.ipynb` | Main notebook: preprocessing, BERTopic and LDA modelling, evaluation |
+| `requirements.txt` | Python dependencies |
+| `CITATION.cff` | Citation metadata |
+| `LICENSE` | MIT licence |
 
-**Evaluation**
-Evaluation metrics such as coherence score (for LDA) are used to assess the quality of the discovered topics. Higher scores indicate better coherence and separation between topics, indicating the effectiveness of the topic modelling approach.
+## How to run
 
-Dependencies
-•	Python 3.x
-•	Libraries: scikit-learn, nltk, pandas, numpy, matplotlib, seaborn, gensim, bertopic
+```bash
+pip install -r requirements.txt
+jupyter notebook Nigeria_Cultural_Heritage_Topic_Modelling.ipynb
+```
 
-**©** **Paul Akinpelu**
+Then run the cells in order. The first run downloads the sentence-transformer model used by BERTopic, so it needs an internet connection.
 
+## Results
+
+| Item | Stated result |
+|---|---|
+| Methods | BERTopic and LDA |
+| Evaluation metrics named in the notebook | Topic coherence, topic diversity, document-topic distribution |
+| Quantitative results | _To be added — no metric values were stated in this README; none have been invented. Please supply the notebook outputs to populate this table and any figures._ |
+
+## Citation
+
+```bibtex
+@misc{akinpelu2026nigeriaheritage,
+  author = {Akinpelu, Paul},
+  title = {Nigeria's cultural heritage using topic modelling},
+  year = {2026},
+  doi = {10.5281/zenodo.24963699},
+  url = {https://doi.org/10.5281/zenodo.24963699}
+}
+@dataset{akinpelu2026nigeriadatasets,
+  author = {Akinpelu, Paul},
+  title = {Nigeria Cultural Heritage Datasets},
+  publisher = {Zenodo},
+  year = {2026},
+  doi = {10.5281/zenodo.24664669},
+  url = {https://doi.org/10.5281/zenodo.24664669}
+}
+```
+
+## Licence
+
+MIT — see `LICENSE`. The dataset on Zenodo is CC BY 4.0.
