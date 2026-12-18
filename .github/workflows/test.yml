@@ -1,0 +1,28 @@
+name: test
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate notebook and compile its code cells
+        run: |
+          python - <<'PY'
+          import json, pathlib
+          nb = json.loads(pathlib.Path('Nigeria_Cultural_Heritage_Topic_Modelling.ipynb').read_text())
+          cells = [c for c in nb['cells'] if c.get('cell_type') == 'code']
+          print(f'{len(cells)} code cells')
+          for i, cell in enumerate(cells):
+              src = ''.join(cell.get('source', []))
+              lines = [l for l in src.splitlines() if not l.lstrip().startswith(('%', '!'))]
+              compile('\n'.join(lines), f'cell-{i}', 'exec')
+          print('All code cells compile')
+          PY
+      - name: Check standard files exist
+        run: test -f README.md && test -f CITATION.cff && test -f LICENSE && test -f requirements.txt
