@@ -68,3 +68,9 @@ Then run the cells in order. The first run downloads the sentence-transformer mo
 ## Licence
 
 MIT — see `LICENSE`. The dataset on Zenodo is CC BY 4.0.
+
+## Run in Google Colab
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Paulakinpelu/Nigeria-Cultural-Heritage-Topic-Modelling-using-BERTopic-LDA/blob/main/Nigeria_Cultural_Heritage_Topic_Modelling.ipynb)
+
+This opens the latest notebook from the `main` branch on GitHub. In Colab, install the dependencies first with `!pip install -r https://raw.githubusercontent.com/Paulakinpelu/Nigeria-Cultural-Heritage-Topic-Modelling-using-BERTopic-LDA/main/requirements.txt` or clone the repository so the data paths resolve.
